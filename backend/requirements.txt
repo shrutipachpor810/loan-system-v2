@@ -1,0 +1,11 @@
+gdown
+google-genai
+openpyxl
+pillow
+pydantic
+pymupdf
+python-dotenv
+requests
+fastapi
+uvicorn
+python-multipart

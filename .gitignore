@@ -1,0 +1,6 @@
+.env
+jobs/
+node_modules/
+dist/
+venv/
+venv/
